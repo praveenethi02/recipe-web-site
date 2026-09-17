@@ -24,45 +24,7 @@ A production-quality food recipe Single Page Application built with **Vue 3**, *
 | Routing | Vue Router 4 |
 | API | DummyJSON.com |
 
-## Getting Started
 
-### Prerequisites
-
-- Node.js ≥ 18
-- npm ≥ 9
-
-### Installation
-
-```bash
-# Clone or extract the project
-cd recipe-app
-
-# Install dependencies
-npm install
-
-# Start development server
-npm run dev
-```
-
-Open [http://localhost:5173](http://localhost:5173) in your browser.
-
-### Build for Production
-
-```bash
-npm run build
-npm run preview
-```
-
-## Demo Login
-
-Use these DummyJSON test credentials to try the auth feature:
-
-- **Username:** `emilys`
-- **Password:** `emilyspass`
-
-## Project Structure
-
-```
 src/
 ├── main.ts                 # App entry point
 ├── App.vue                 # Root component
