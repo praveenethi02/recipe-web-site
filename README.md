@@ -1,8 +1,7 @@
 # RecipeCraft 🍳
 
-A production-quality food recipe Single Page Application built with **Vue 3**, **TypeScript**, **Pinia**, **Vue Router**, and **Tailwind CSS**. Consumes the [DummyJSON Recipes API](https://dummyjson.com/docs/recipes).
-
-## Features
+A production-quality food recipe Single Page Application built with **Vue 3**, **TypeScript**, **Pinia**, **Vue Router**, and **Tailwind CSS**. Consumes the [DummyJSON Recipes API](https://dummyjson.com/docs/recipes).Using this ap
+application we can find the food recipes.# Features
 
 - 🔍 **Recipe Discovery** — Browse, search, and filter 50+ recipes
 - 🌍 **Filter by** cuisine, difficulty, and meal type
